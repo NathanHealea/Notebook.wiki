@@ -7,7 +7,7 @@ My goal is to define terms, definitions and hierarchies that can be applied to a
 *project road map* is a plan of action how a project or solution will evolve over time. [[1]](#resources)
 
 # Initiatives
-- Comes from the company leader ship time. (also know as the C suit)
+- Comes from the company leadership team (also know as the C suit)
 
 # Epics
 
