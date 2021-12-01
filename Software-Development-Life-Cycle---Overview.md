@@ -3,6 +3,6 @@ Software Development Life Cycle (SDLC) are heart and sole of a team and either m
 Each and everyday developers like you and me work tickets through a SDLC. I have seen SDLCS where tickets moved through the life cycle like butter other caused frustration and confusion among teams and managers. 
 
 ## Table of Contents
-1. #### [Tickets Terms, Definition, and Hierarchy](sdlc-ttdh)
+1. #### [Ticket Terms, Definitions, and Hierarchies](sdlc-ttdh)
 2. #### [Life Cycle](sdlc-lc)
 3. #### [Processes](sdlc-proc)
