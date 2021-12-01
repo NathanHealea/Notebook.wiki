@@ -4,9 +4,9 @@ Since becoming a developer I have worn many hat, Project Manager, Solution Archi
 
 The Goal of my notebook it create a corpus of ideas, frameworks, and solutions that be drown from in order to speed up the problem solving process. While not all problems can be solve using the same solution. Having a corpus to draw from can help lay the ground work, can allow my to focus on the specifics of the problem.
 
-#### Table of contents
-1. [Software Development Life Cycle](sdlc)
-2. [Coding Standards](cs)
-3. [Application Recommendation](ar)
-4. [Libraries](libs)
-5. [Code Templates](ct)
+## Table of contents
+1. #### [Software Development Life Cycle](sdlc)
+2. #### [Coding Standards](cs)
+3. #### [Application Recommendation](ar)
+4. #### [Libraries](libs)
+5. #### [Code Templates](ct)
