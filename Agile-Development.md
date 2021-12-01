@@ -1,2 +1,2 @@
 Table of Contents
-- [Definitions](agile-development-definitions)
+1 [Definitions](agile-development-definitions)
