@@ -26,6 +26,13 @@ Reading through some of the resource listed below, Epics comes from a Theme or I
 
 In these example, Initiatives are large and may contain more then one epic from different departments or teams. The epic describes a body of work that is a tangible goal to meet a incentive or theme.
 
+### Hierarchy
+```
+|-- Theme / Initiative
+  |-- Epics
+    | -- ?
+```
+
 ## Example
 Meet Oregon Department of Education 2023 regulations for a secure student portal.
 
