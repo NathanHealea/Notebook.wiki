@@ -13,12 +13,12 @@ My goal is to define terms, definitions and hierarchies that can be applied to a
   - Be able to answer or find the answer to question involving the Epic
   - Be able to make decision or get a decision when needed for the Epic
 
-## When is an Epic done?
+## Definition on of Done
 An Epic is done when the stakeholder or owner verifies that all requirements have been meet. The environment to which this verification takes place may differ depending on the environment set up of the team, but is best done in a Staging or QA environment (_See [Environments]() for details_).  
 
 When a stakeholder or owner is not part of the Epic, the Development should considered an Epic to be completed once all stores under the have been completed. Its best that a Team Lead or Manager verifies the competition of the Epic.
 
-## Notes & Thoughts
+## Notes
 Reading through some of the resource listed below, Epics comes from a Theme or Initiative of the company. Some examples of an initiative or theme may be as followed:
 - Meet Oregon Department of Education Regulation for 2023
 - Increate Move ticket sales by 10%
@@ -26,7 +26,7 @@ Reading through some of the resource listed below, Epics comes from a Theme or I
 
 In these example, Initiatives are large and may contain more then one epic from different departments or teams. The epic describes a body of work that is a tangible goal to meet a incentive or theme.
 
-### Hierarchy
+## Hierarchy
 ```
 |-- Theme / Initiative
   |-- Epics
