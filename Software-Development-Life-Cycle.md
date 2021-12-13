@@ -1,18 +1,12 @@
-{Into TBD}
+Software Development Life Cycle (SDLC) are heart and sole of a team and either make or break a team. 
 
-#Table of Contents
-1. Tickets
-    1. [Epics](https://github.com/NathanHealea/notebook/wiki/Epics)
-    2. [Stories](https://github.com/NathanHealea/notebook/wiki/Stories)
-    3. [Tasks](https://github.com/NathanHealea/notebook/wiki/Taks)
-2. Workflow
-    1. [Intake](https://github.com/NathanHealea/notebook/wiki/Workflow-Intake)
-    2. [Planning](https://github.com/NathanHealea/notebook/wiki/Workflow-Planning)
-    3. [Developing](https://github.com/NathanHealea/notebook/wiki/Workflow-Developing)
-    4. [Testing](https://github.com/NathanHealea/notebook/wiki/Workflow-Testing)
-    5. [Staging](https://github.com/NathanHealea/notebook/wiki/Workflow-Staging)
-    6. [Releasing](https://github.com/NathanHealea/notebook/wiki/Workflow-Releasing)
-3. Git
-    1. [Branching]()
-    2. 
+Each and everyday developers like you and me work tickets through a SDLC. I have seen SDLCS where tickets moved through the life cycle like butter other caused frustration and confusion among teams and managers. 
 
+## Table of Contents
+1. #### Ticket Terms, Definitions, and Hierarchies
+    1. ###### [Initiatives/Themes](Initiatives-And-Themes)
+    1. ###### [Epics](Epics)
+    2. ###### [Stories](Stories)
+    3. ###### [Tasks](Tasks)
+2. #### [Life Cycle](Life-Cycle)
+3. #### [Processes](Processes)
