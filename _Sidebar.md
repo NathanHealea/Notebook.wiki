@@ -4,5 +4,5 @@
 3. #### [Application Recommendation](Application-Recommendation)
 4. #### [Libraries](Libraries)
 5. #### [Code Templates](Code-Templates)
-6. #### [Architecture and Principles](Architecture-Principles)
-7. #### [Data Structures and Algorithm](Data-Structures-Algorithms)
+6. #### [Architecture and Principles](Architecture-And-Principles)
+7. #### [Data Structures and Algorithm](Data-Structures-And-Algorithms)
