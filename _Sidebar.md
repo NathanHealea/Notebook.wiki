@@ -1,4 +1,4 @@
-#### [Home](wiki)
+0. #### [Home](Home)
 1. #### [Software Development Life Cycle](Software-Development-Life-Cycle)
 2. #### [Coding Standards](Coding-Standards)
 3. #### [Application Recommendation](Application-Recommendation)
