@@ -10,8 +10,7 @@
 ## Sorted Array
 | Operation | Time Complexity |
 | ---------- | :------------:  |
-| Search   | O(log(n)                                                                                                                                    
-                                                                                ) |
+| Search   | O(log(n)) |
 | Insert   | O(n) |
 | Delete   | O(n) |
 
